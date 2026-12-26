@@ -1,6 +1,6 @@
 # Fazenda Feliz 3D — site oficial
 
-Site estático do **Fazenda Feliz 3D**, versão Alpha 1.2-r3, da NexuStudio.
+Site estático do **Fazenda Feliz 3D**, versão 1.2-r3, Etapa 2.6 — Otimização de Desempenho, da NexuStudio.
 Desenvolvido por Rique Felipe.
 
 O site publica somente a página, as imagens autorizadas e a exportação Web
@@ -11,7 +11,7 @@ não fazem parte deste repositório.
 
 - Site: https://riquedevindie.github.io/fazenda-feliz-3d-web/
 - Jogar no navegador: https://riquedevindie.github.io/fazenda-feliz-3d-web/jogar/index.html
-- APK Android: https://github.com/riquedevindie/fazenda-feliz-3d-web/releases/download/v1.2-r3/Fazenda-Feliz-3D-Colina-R3.apk
+- APK Android: https://github.com/riquedevindie/fazenda-feliz-3d-web/releases/download/etapa-2.6/Fazenda-Feliz-3D-Etapa26.apk
 - Repositório: https://github.com/riquedevindie/fazenda-feliz-3d-web
 
 O multiplayer continua no relay já publicado:
