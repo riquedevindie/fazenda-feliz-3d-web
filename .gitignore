@@ -1,0 +1,39 @@
+# Código e fontes do jogo — nunca publicar
+*.gd
+*.gdc
+*.tscn
+*.scn
+*.tres
+*.res
+project.godot
+.godot/
+android/
+*.blend
+*.fbx
+*.glb
+*.gltf
+
+# Pacotes, backups e assinatura
+*.tar
+*.tar.gz
+*.zip
+*.apk
+*.idsig
+*.keystore
+*.jks
+*.pem
+*.p12
+Fontes-Colina.zip
+.atelier26/
+
+# Segredos e ambiente
+.env
+.env.*
+*.token
+secrets/
+credenciais*
+
+# Sistema
+.DS_Store
+Thumbs.db
+*~
