@@ -1,6 +1,6 @@
 # Fazenda Feliz 3D — site oficial
 
-Site estático do **Fazenda Feliz 3D**, versão 1.2-r3, Etapa 2.6 — Otimização de Desempenho, da NexuStudio.
+Site estático do **Fazenda Feliz 3D**, versão 1.2-r3, Vila Primavera, Alpha, da NexuStudio.
 Desenvolvido por Rique Felipe.
 
 O site publica somente a página, as imagens autorizadas e a exportação Web
@@ -11,7 +11,7 @@ não fazem parte deste repositório.
 
 - Site: https://riquedevindie.github.io/fazenda-feliz-3d-web/
 - Jogar no navegador: https://riquedevindie.github.io/fazenda-feliz-3d-web/jogar/index.html
-- APK Android: https://github.com/riquedevindie/fazenda-feliz-3d-web/releases/download/etapa-2.6/Fazenda-Feliz-3D-Etapa26.apk
+- APK Android: https://github.com/riquedevindie/fazenda-feliz-3d-web/releases/download/vila-primavera/Fazenda-Feliz-Vila-Primavera.apk
 - Repositório: https://github.com/riquedevindie/fazenda-feliz-3d-web
 
 O multiplayer continua no relay já publicado:
@@ -19,6 +19,9 @@ O multiplayer continua no relay já publicado:
 `wss://fazenda-feliz-relay.onrender.com/ws`
 
 Este site não altera esse servidor.
+
+O jogo continua em Alpha. Melhorias de desempenho e multiplayer seguem em andamento.
+Os testes de três jogadores ainda estão pendentes.
 
 ## O que entra no repositório
 
@@ -28,6 +31,10 @@ Este site não altera esse servidor.
 - `.nojekyll`, `.gitignore`, `atualizar_site.sh`
 
 O APK fica no GitHub Releases, não dentro do site.
+
+A publicação anterior, Etapa 2.6, permanece recuperável no commit
+`5fba37f553661f84cb5b481d9e9a136479a2ede2`, na tag `rollback-etapa-2.6`
+e no Release `etapa-2.6`.
 
 ## Como atualizar o jogo Web
 

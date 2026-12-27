@@ -58,6 +58,8 @@ a { color: inherit; }
 .hero,
 .elenco,
 .funcoes,
+.novidades,
+.vila,
 .colecao,
 .android,
 .rodape {
@@ -228,8 +230,26 @@ h2 { margin: 0 0 10px; font-size: clamp(1.8rem, 3vw, 2.5rem); color: var(--madei
 .elenco,
 .funcoes,
 .novidades,
+.vila,
 .colecao,
 .android { padding: 28px 0 12px; }
+
+.visita {
+  margin-top: 18px;
+  padding: 22px 22px 18px;
+  background: rgba(255, 250, 240, 0.92);
+  border: 3px solid rgba(138, 90, 50, 0.28);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+}
+
+.visita h3 { margin: 0 0 8px; }
+
+.visita ul { margin: 0 0 12px; padding-left: 1.2rem; }
+
+.visita li { margin: 0 0 6px; }
+
+.galeria-vila { grid-template-columns: repeat(3, 1fr); }
 
 .secao-cabeca { max-width: 40rem; margin-bottom: 18px; }
 
@@ -312,6 +332,7 @@ h2 { margin: 0 0 10px; font-size: clamp(1.8rem, 3vw, 2.5rem); color: var(--madei
 @media (max-width: 900px) {
   .hero,
   .galeria,
+  .galeria-vila,
   .android-caixa,
   .grade { grid-template-columns: 1fr 1fr; }
 
@@ -324,6 +345,7 @@ h2 { margin: 0 0 10px; font-size: clamp(1.8rem, 3vw, 2.5rem); color: var(--madei
   .versao { justify-content: flex-start; }
   .grade,
   .galeria,
+  .galeria-vila,
   .android-caixa { grid-template-columns: 1fr; }
 
   .acoes { flex-direction: column; }

@@ -124,18 +124,18 @@ window.addEventListener('DOMContentLoaded', () => {
 			<div id="status-notice"></div>
 		</div>
 
-		<script src="index.js?v=etapa26"></script>
+		<script src="index.js?v=primavera"></script>
 		<script>
 const fetchSemCache = window.fetch.bind(window);
 window.fetch = function (entrada, opcoes) {
 	const url = typeof entrada === "string" ? entrada : (entrada && entrada.url) || "";
-	if (/index\.(pck|wasm)(\?|$)/.test(url) && url.indexOf("v=etapa26") === -1) {
-		const destino = url + (url.indexOf("?") === -1 ? "?" : "&") + "v=etapa26";
+	if (/index\.(pck|wasm)(\?|$)/.test(url) && url.indexOf("v=primavera") === -1) {
+		const destino = url + (url.indexOf("?") === -1 ? "?" : "&") + "v=primavera";
 		entrada = typeof entrada === "string" ? destino : new Request(destino, entrada);
 	}
 	return fetchSemCache(entrada, opcoes);
 };
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":8980032,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":9221956,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
