@@ -1,6 +1,6 @@
 # Fazenda Feliz 3D — site oficial
 
-Site estático do **Fazenda Feliz 3D**, versão 1.2-r3, Vila Viva, Alpha, da NexuStudio.
+Site estático do **Fazenda Feliz 3D**, versão 1.4-haras, Safra, Alpha, da NexuStudio.
 Desenvolvido por Rique Felipe.
 
 O site publica somente a página, as imagens autorizadas e a exportação Web
@@ -11,7 +11,7 @@ não fazem parte deste repositório.
 
 - Site: https://riquedevindie.github.io/fazenda-feliz-3d-web/
 - Jogar no navegador: https://riquedevindie.github.io/fazenda-feliz-3d-web/jogar/index.html
-- APK Android: https://github.com/riquedevindie/fazenda-feliz-3d-web/releases/download/vila-viva-roxo/Fazenda-Feliz-3D-Vila-Viva-Roxo.apk
+- APK Android: https://github.com/riquedevindie/fazenda-feliz-3d-web/releases/download/safra-1.4-haras/Fazenda-Feliz-3D-Safra-Otimizado.apk
 - Repositório: https://github.com/riquedevindie/fazenda-feliz-3d-web
 
 O multiplayer continua no relay já publicado:
